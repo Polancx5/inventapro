@@ -1,0 +1,80 @@
+-- Nueva categoría
+INSERT INTO categorias_producto (departamento_id, nombre) VALUES
+('d1000000-0000-0000-0000-000000000001','Tés');
+
+-- Productos
+INSERT INTO productos
+  (departamento_id, categoria_id, nombre, codigo_barras,
+   unidad_medida, stock_minimo, stock_actual, tiene_caducidad)
+VALUES
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE ROOIBOS CHAI DE LA CASA 1KG','73847496','KG',1,3,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE ROOIBOS NARANJA DE LA CASA 500G','73847519','KG',2,3,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE ROOIBOS VAINILLA DE LA CASA 1KG','73847601','KG',1,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE VERDE IVANA DE LA CASA 1KG','73847502','KG',1,1,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE BLANCO PARAISO DE LA CASA 1KG','73847892','KG',1,1,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE ENAMORATE DE LA CASA 1KG','73847991','KG',1,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE MANZANILLA CHAI DE LA CASA 1KG','74090204','KG',1,1,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE PUER CHAI DE LA CASA 1KG','73848042','KG',1,0,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE VERDE MARROQUI DE LA CASA 1KG','73847489','KG',1,1,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE MEXICAN CHAI DE LA CASA 1KG','73847854','KG',2,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE VERDE TROPICAL DE LA CASA 1KG','73847878','KG',2,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE ALMENDRAS A LA CANELA DE LA CASA 1KG','73847922','KG',2,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE OMAS GARDEN DE LA CASA 1KG','73848134','KG',2,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE GUAYABA DE LA CASA 1KG','73847632','KG',2,9,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE OPERA DE LA CASA 1KG','73847915','KG',1,1,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE CEREZA NEGRA DE LA CASA 1KG','73847939','KG',1,2,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Tés' LIMIT 1),
+   'TE MANGO MANILA DE LA CASA 1KG','73848080','KG',2,6,FALSE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'SABORIZANTE PUMPKIN TEMPORADA','78415706','PIEZA',3,0,TRUE);

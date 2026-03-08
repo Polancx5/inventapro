@@ -1,0 +1,51 @@
+INSERT INTO productos
+  (departamento_id, categoria_id, nombre, codigo_barras,
+   unidad_medida, stock_minimo, stock_actual, tiene_caducidad)
+VALUES
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE CARAMELO 1883 1L','74651597','PIEZA',6,18,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE MALVAVISCO TOSTADO 1883 1L','74651603','PIEZA',6,11,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE ALMENDRA 1883 1L','74651658','PIEZA',6,6,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE AMARETTO 1883 1L','74651672','PIEZA',6,8,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE MENTA VERDE 1883 1L','74651689','PIEZA',6,11,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE AVELLANA 1883 1L','74651696','PIEZA',6,19,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE VAINILLA 1883 1L','74651719','PIEZA',6,7,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE CHOCOLATE BLANCO 1883 1L','74651726','PIEZA',6,5,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE CREMA IRLANDESA 1883 1L','74685912','PIEZA',6,5,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE CHOCOLATE SUIZO 1883 1L','74685929','PIEZA',6,5,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'SABORIZANTE DE CANELA 1883 1L','78375963','PIEZA',6,6,TRUE),
+
+  ('d1000000-0000-0000-0000-000000000001',
+   (SELECT id FROM categorias_producto WHERE nombre='Jarabes' LIMIT 1),
+   'JARABE DE LIMON AMARILLO 1L','79060523','PIEZA',2,1,TRUE);
