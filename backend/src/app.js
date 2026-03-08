@@ -16,6 +16,7 @@ app.get('/health', (_, res) =>
 );
 
 app.use('/api/auth',        require('./modules/auth/auth.routes'));
+app.use('/api/categorias',  require('./modules/categorias/categorias.routes'));
 app.use('/api/productos',   require('./modules/productos/productos.routes'));
 app.use('/api/movimientos', require('./modules/movimientos/movimientos.routes'));
 app.use('/api/dashboard',   require('./modules/dashboard/dashboard.routes'));

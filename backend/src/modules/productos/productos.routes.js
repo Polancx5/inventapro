@@ -5,7 +5,7 @@ const { ok, fail } = require('../../shared/utils/response');
 
 router.get('/', auth, async (req, res) => {
   try {
-    const { search } = req.query;
+    const { search, categoria_id } = req.query;
     let sql = `
       SELECT p.*, d.nombre as departamento_nombre,
              cat.nombre as categoria_nombre,
@@ -17,10 +17,18 @@ router.get('/', auth, async (req, res) => {
       WHERE d.tienda_id = $1 AND p.activo = TRUE
     `;
     const params = [req.user.tienda_id];
-    if (search) {
-      sql += ` AND (p.nombre ILIKE $2 OR p.codigo_barras = $2)`;
-      params.push(`%${search}%`);
+    let i = 2;
+
+    if (categoria_id) {
+      sql += ` AND p.categoria_id = $${i++}`;
+      params.push(categoria_id);
     }
+    if (search) {
+      sql += ` AND (p.nombre ILIKE $${i} OR p.codigo_barras = $${i + 1})`;
+      params.push(`%${search}%`, search);
+      i += 2;
+    }
+
     sql += ` ORDER BY p.nombre`;
     const result = await query(sql, params);
     return ok(res, result.rows);

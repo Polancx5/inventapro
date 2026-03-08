@@ -28,10 +28,15 @@ export const authAPI = {
 };
 
 export const productosAPI = {
-  getAll:       (search = '') => api.get(`/productos${search ? `?search=${search}` : ''}`),
-  getByBarcode: (codigo)      => api.get(`/productos/barcode/${codigo}`),
-  crear:        (data)        => api.post('/productos', data),
-  actualizar:   (id, data)    => api.put(`/productos/${id}`, data),
+  getAll:         (params = {}) => api.get('/productos', { params }),
+  getByBarcode:   (codigo)       => api.get(`/productos/barcode/${codigo}`),
+  getByCategoria: (categoria_id) => api.get('/productos', { params: { categoria_id, limit: 200 } }),
+  crear:          (data)         => api.post('/productos', data),
+  actualizar:     (id, data)     => api.put(`/productos/${id}`, data),
+};
+
+export const categoriasAPI = {
+  getAll: () => api.get('/categorias'),
 };
 
 export const movimientosAPI = {
